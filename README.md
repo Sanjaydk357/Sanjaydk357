@@ -265,21 +265,11 @@ I enjoy solving real-world problems through clean code, efficient data processin
 <div align="center">
   <!-- GitHub Stats & Streak Counter -->
   <a href="https://github.com/Sanjaydk357">
-    <img height="175em" src="https://github-readme-stats.vercel.app/api?username=Sanjaydk357&show_icons=true&theme=tokyonight&hide_border=true&title_color=00F7FF&icon_color=00F7FF&text_color=cbe3e7&bg_color=0D1117" alt="Sanjay's GitHub Stats" />
     <img height="175em" src="https://streak-stats.demolab.com?user=Sanjaydk357&theme=tokyonight&hide_border=true&border_radius=5&background=0D1117&ring=00F7FF&fire=00F7FF&currStreakNum=00F7FF" alt="GitHub Streak" />
   </a>
   <br/>
 
-  <!-- Top Languages -->
-  <a href="https://github.com/Sanjaydk357">
-    <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sanjaydk357&layout=compact&theme=tokyonight&hide_border=true&title_color=00F7FF&text_color=cbe3e7&bg_color=0D1117" alt="Top Languages" />
-  </a>
-  <br/><br/>
 
-  <!-- Interactive Activity Graph -->
-  <a href="https://github.com/Sanjaydk357">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sanjaydk357&theme=tokyo-night&hide_border=true&area=true&color=00F7FF" width="98%" alt="Sanjay's Activity Graph" />
-  </a>
 </div>
 
 <!-- Animated Neon Divider -->
