@@ -18,10 +18,10 @@
   <a href="YOUR_LINKEDIN_URL" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect_With_Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank">
+  <a href="https://github.com/Sanjaydk357" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=00F7FF&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=Sanjaydk357&label=Profile%20Views&color=00F7FF&style=for-the-badge" alt="Profile Views" />
 </div>
 
 <!-- Animated Neon Divider -->
@@ -264,18 +264,18 @@ I enjoy solving real-world problems through clean code, efficient data processin
 
 <div align="center">
   <!-- GitHub Trophies -->
-  <img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" width="100%" alt="GitHub Trophies" />
+  <img src="https://github-profile-trophy.vercel.app/?username=Sanjaydk357&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" width="100%" alt="GitHub Trophies" />
   <br/><br/>
 
   <!-- Stats & Streak Side-by-Side -->
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
-  <img height="180em" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Sanjaydk357&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
+  <img height="180em" src="https://streak-stats.demolab.com?user=Sanjaydk357&theme=tokyonight&hide_border=true" />
   <br/>
 
   <!-- Top Languages & Activity Graph -->
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sanjaydk357&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" />
   <br/><br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&hide_border=true&area=true" width="98%" alt="Activity Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sanjaydk357&theme=tokyo-night&hide_border=true&area=true" width="98%" alt="Activity Graph" />
 </div>
 
 <!-- Animated Neon Divider -->
@@ -289,7 +289,7 @@ I enjoy solving real-world problems through clean code, efficient data processin
   <p>
     📧 <b>Email:</b> <a href="mailto:sanjaydk357@gmail.com">sanjaydk357@gmail.com</a> &nbsp;|&nbsp;
     📍 <b>Location:</b> Bengaluru, India 🇮🇳 &nbsp;|&nbsp;
-    💻 <a href="https://github.com/YOUR_GITHUB_USERNAME"><b>GitHub Profile</b></a> &nbsp;|&nbsp;
+    💻 <a href="https://github.com/Sanjaydk357"><b>GitHub Profile</b></a> &nbsp;|&nbsp;
     🔗 <a href="YOUR_LINKEDIN_URL"><b>LinkedIn</b></a>
   </p>
 
