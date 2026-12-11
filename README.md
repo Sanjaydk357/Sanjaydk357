@@ -15,7 +15,7 @@
   <a href="mailto:sanjaydk357@gmail.com">
     <img src="https://img.shields.io/badge/Email-sanjaydk357%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="YOUR_LINKEDIN_URL" target="_blank">
+  <a href="https://www.linkedin.com/in/sanjay-s-dk357/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect_With_Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://github.com/Sanjaydk357" target="_blank">
@@ -61,46 +61,46 @@ I enjoy solving real-world problems through clean code, efficient data processin
   <tr>
     <td align="center" width="33%">
       <h3>💻 Languages</h3>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-      <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
+      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /><br/>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" /><br/>
+      <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" /><br/>
       <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
     </td>
     <td align="center" width="33%">
       <h3>🎨 Frontend</h3>
-      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-      <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" /><br/>
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" /><br/>
+      <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" /><br/>
+      <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" /><br/>
       <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
     </td>
     <td align="center" width="33%">
       <h3>⚙️ Backend</h3>
-      <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
-      <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
-      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-      <img src="https://img.shields.io/badge/REST_API-005571?style=for-the-badge&logo=fastapi&logoColor=white" />
+      <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" /><br/>
+      <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" /><br/>
+      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" /><br/>
+      <img src="https://img.shields.io/badge/REST_API-005571?style=for-the-badge" />
     </td>
   </tr>
   <tr>
     <td align="center">
       <h3>🗄️ Databases</h3>
-      <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-      <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+      <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" /><br/>
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" /><br/>
       <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
     </td>
     <td align="center">
       <h3>🤖 Automation & Vision</h3>
-      <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" />
-      <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" />
+      <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" /><br/>
+      <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" /><br/>
       <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
     </td>
     <td align="center">
       <h3>🛠️ Tools & Cloud</h3>
-      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-      <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-      <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" /><br/>
+      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /><br/>
+      <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" /><br/>
+      <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" /><br/>
       <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" />
     </td>
   </tr>
@@ -263,19 +263,23 @@ I enjoy solving real-world problems through clean code, efficient data processin
 ## <img src="https://user-images.githubusercontent.com/74038190/212284094-e50ceae2-de86-4dd6-9c2c-13c28c8d801f.gif" width="30px"> GitHub Analytics & Activity
 
 <div align="center">
-  <!-- GitHub Trophies -->
-  <img src="https://github-profile-trophy.vercel.app/?username=Sanjaydk357&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" width="100%" alt="GitHub Trophies" />
-  <br/><br/>
-
-  <!-- Stats & Streak Side-by-Side -->
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Sanjaydk357&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
-  <img height="180em" src="https://streak-stats.demolab.com?user=Sanjaydk357&theme=tokyonight&hide_border=true" />
+  <!-- GitHub Stats & Streak Counter -->
+  <a href="https://github.com/Sanjaydk357">
+    <img height="175em" src="https://github-readme-stats.vercel.app/api?username=Sanjaydk357&show_icons=true&theme=tokyonight&hide_border=true&title_color=00F7FF&icon_color=00F7FF&text_color=cbe3e7&bg_color=0D1117" alt="Sanjay's GitHub Stats" />
+    <img height="175em" src="https://streak-stats.demolab.com?user=Sanjaydk357&theme=tokyonight&hide_border=true&border_radius=5&background=0D1117&ring=00F7FF&fire=00F7FF&currStreakNum=00F7FF" alt="GitHub Streak" />
+  </a>
   <br/>
 
-  <!-- Top Languages & Activity Graph -->
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sanjaydk357&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" />
+  <!-- Top Languages -->
+  <a href="https://github.com/Sanjaydk357">
+    <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sanjaydk357&layout=compact&theme=tokyonight&hide_border=true&title_color=00F7FF&text_color=cbe3e7&bg_color=0D1117" alt="Top Languages" />
+  </a>
   <br/><br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sanjaydk357&theme=tokyo-night&hide_border=true&area=true" width="98%" alt="Activity Graph" />
+
+  <!-- Interactive Activity Graph -->
+  <a href="https://github.com/Sanjaydk357">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sanjaydk357&theme=tokyo-night&hide_border=true&area=true&color=00F7FF" width="98%" alt="Sanjay's Activity Graph" />
+  </a>
 </div>
 
 <!-- Animated Neon Divider -->
@@ -290,7 +294,7 @@ I enjoy solving real-world problems through clean code, efficient data processin
     📧 <b>Email:</b> <a href="mailto:sanjaydk357@gmail.com">sanjaydk357@gmail.com</a> &nbsp;|&nbsp;
     📍 <b>Location:</b> Bengaluru, India 🇮🇳 &nbsp;|&nbsp;
     💻 <a href="https://github.com/Sanjaydk357"><b>GitHub Profile</b></a> &nbsp;|&nbsp;
-    🔗 <a href="YOUR_LINKEDIN_URL"><b>LinkedIn</b></a>
+    🔗 <a href="https://www.linkedin.com/in/sanjay-s-dk357/"><b>LinkedIn Profile</b></a>
   </p>
 
   <br/>
